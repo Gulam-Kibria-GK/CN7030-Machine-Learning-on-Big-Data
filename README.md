@@ -4,6 +4,14 @@ This repository contains my coursework and practical work for **CN7030 – Machi
 
 ---
 
+## 👨‍🎓 Student
+
+**Md Gulam Kibria Chowdhury**    
+**MSc Artificial Intelligence**  
+**University of East London**
+
+---
+
 ## 📚 Coursework & Dataset Table
 
 The table below provides an overview of the weekly assignments, datasets, and notebooks included in this repository.
@@ -75,9 +83,3 @@ Each notebook includes information about:
 [CN7030 – Machine Learning on Big Data](https://github.com/Gulam-Kibria-GK/CN7030-Assignment)
 
 ---
-
-## 👨‍🎓 Student
-
-**Md Gulam Kibria Chowdhury**    
-**MSc Artificial Intelligence**  
-**University of East London**
