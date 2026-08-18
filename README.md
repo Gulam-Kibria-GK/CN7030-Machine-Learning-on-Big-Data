@@ -6,8 +6,8 @@ This repository contains my coursework and practical work for **CN7030 – Machi
 
 ## 👨‍🎓 Student
 
-**Md Gulam Kibria Chowdhury**    
-**MSc Artificial Intelligence** 
+**Md Gulam Kibria Chowdhury**  
+**MSc Artificial Intelligence**  
 **Student ID: 3242898**  
 **University of East London**
 
