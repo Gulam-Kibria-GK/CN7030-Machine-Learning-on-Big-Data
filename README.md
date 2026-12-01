@@ -1,4 +1,4 @@
-# CN7030 (2025/26 T3) – Machine Learning on Big Data
+# CN7030 – Machine Learning on Big Data
 
 This repository contains my coursework and practical work for **CN7030 – Machine Learning on Big Data** at the **University of East London (UEL), Docklands Campus**.
 
